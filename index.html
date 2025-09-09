@@ -1,0 +1,72 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Mini JS Project</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    .hidden { display: none; }
+    .box { padding: 10px; border: 1px solid #ccc; display: inline-block; margin-top: 10px; }
+    #hoverBox { 
+      width: 150px; 
+      height: 60px; 
+      line-height: 60px; 
+      text-align: center; 
+      border-radius: 6px; 
+      border: 1px solid #ddd; 
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h1 id="title">Welcome!</h1>
+
+  <!-- Greeting Section -->
+  <div>
+    <input id="nameInput" placeholder="Type your name" />
+    <button id="greetBtn">Greet me</button>
+    <div id="greeting" class="box"></div>
+  </div>
+
+  <hr>
+
+  <!-- Background / Theme Section -->
+  <div>
+    <button id="bgBtn">Change Background</button>
+    <select id="themeSelect">
+      <option value="">Choose theme</option>
+      <option value="light">Light</option>
+      <option value="dark">Dark</option>
+      <option value="colorful">Colorful</option>
+    </select>
+  </div>
+
+  <hr>
+
+  <!-- Loop Example -->
+  <div>
+    <button id="printBtn">Print numbers 1→5</button>
+    <div id="numbers" class="box"></div>
+  </div>
+
+  <hr>
+
+  <!-- Show/Hide Section -->
+  <div>
+    <button id="toggleInfoBtn">Show/Hide Info</button>
+    <div id="info" class="box hidden">
+      <p>This is some extra information. You can hide or show it.</p>
+    </div>
+  </div>
+
+  <hr>
+
+  <!-- Hover Box -->
+  <div>
+    <div id="hoverBox">Hover over me</div>
+  </div>
+
+  <!-- Link to external JavaScript -->
+  <script src="script.js" defer></script>
+</body>
+</html>
